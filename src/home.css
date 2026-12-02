@@ -371,60 +371,6 @@
   border-left-color: var(--kl-line);
 }
 
-/* --------------------------------------------------------- 2. Catégories */
-
-.kl-cats {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.kl-cat {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 30px;
-  min-height: 156px;
-  padding: 20px 18px;
-  border: 1px solid var(--kl-line);
-  background: #fff;
-  color: var(--kl-ink);
-  font-family: inherit;
-  text-align: left;
-  text-decoration: none;
-  cursor: pointer;
-  transition: border-color var(--sy-standard, 200ms ease-out), transform var(--sy-standard, 200ms ease-out);
-}
-
-.kl-cat:hover {
-  border-color: var(--kl-ink);
-  transform: translateY(-2px);
-}
-
-.kl-cat svg {
-  width: 28px;
-  height: 28px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.kl-cat b {
-  display: block;
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-}
-
-.kl-cat span {
-  display: block;
-  margin-top: 4px;
-  color: var(--kl-muted);
-  font-size: 11px;
-}
-
 /* ---------------------------------------------------------- 3. Annonces */
 
 .kl-tabs {
@@ -878,10 +824,6 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .kl-cats {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
 }
 
 @media (max-width: 989px) {
@@ -1056,17 +998,6 @@
     border-top: 1px solid var(--kl-line);
   }
 
-  .kl-cats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-
-  .kl-cat {
-    min-height: 128px;
-    gap: 20px;
-    padding: 16px 14px;
-  }
-
   .kl-grid {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1183,6 +1114,7 @@
 /* --------------------------------------------------------------- Catégories dCarList (Popular Cars by Category) */
 
 .kl-cats {
+  display: block;
   padding: 84px 0 72px;
   background: var(--kl-bg);
   border-bottom: 1px solid var(--kl-line);
