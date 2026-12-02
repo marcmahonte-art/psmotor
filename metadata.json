@@ -1,0 +1,6 @@
+{
+  "name": "Le Showroom — Maison Auto",
+  "description": "Touchez un repère sur un véhicule pour configurer. Explorez le showroom et isolez un modèle pour lancer votre demande.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
