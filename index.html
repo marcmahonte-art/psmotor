@@ -121,61 +121,77 @@
         </div>
       </section>
 
-      <section class="kl-cats" aria-labelledby="cats-title">
+      <section class="kl-cats" aria-labelledby="cats-title" data-kl-cat-carousel>
         <div class="kl-wrap">
-          <div class="kl-head">
-            <div>
-              <span class="kl-eyebrow">Parcourir par catégorie</span>
-              <h2 class="kl-h2" id="cats-title">Choisissez votre style de conduite.</h2>
-            </div>
-            <p class="kl-lead">Spécialiste des véhicules chinois neufs, SUV, pick-up, modèles de luxe et électriques à Ouaga 2000.</p>
+          <div class="kl-cats__head">
+            <span class="kl-cats__eyebrow">Choisir par type</span>
+            <h2 class="kl-h2" id="cats-title">Véhicules par Catégorie</h2>
+            <p class="kl-lead">Parcourez nos modèles par carrosserie et trouvez le véhicule qui correspond le mieux à vos besoins.</p>
           </div>
 
-          <div class="kl-cats__grid">
-            <button class="kl-cat" type="button" data-kl-chip="suv">
-              <span class="kl-cat__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M3 14h18l-1.5-5H6L3 14Z" /><path d="M2 14v4h2m16-4v4h2M5 18h14" /><circle cx="7" cy="18" r="2" /><circle cx="17" cy="18" r="2" /></svg>
-              </span>
-              <div>
-                <span class="kl-cat__name">SUV</span>
-                <span class="kl-cat__count">Changan, Toyota, Honda, Mercedes</span>
-              </div>
+          <div class="kl-cats__pills-wrap">
+            <div class="kl-cats__pills" role="tablist" aria-label="Catégories de véhicules">
+              <button class="kl-cats__pill is-active" type="button" role="tab" aria-selected="true" data-cat-idx="0">Berline Sport</button>
+              <button class="kl-cats__pill" type="button" role="tab" aria-selected="false" data-cat-idx="1">SUV Luxe</button>
+              <button class="kl-cats__pill" type="button" role="tab" aria-selected="false" data-cat-idx="2">4x4</button>
+              <button class="kl-cats__pill" type="button" role="tab" aria-selected="false" data-cat-idx="3">SUV Compact</button>
+              <button class="kl-cats__pill" type="button" role="tab" aria-selected="false" data-cat-idx="4">Crossover</button>
+              <button class="kl-cats__pill" type="button" role="tab" aria-selected="false" data-cat-idx="5">Grand SUV</button>
+              <button class="kl-cats__pill" type="button" role="tab" aria-selected="false" data-cat-idx="6">Berline Hybride</button>
+              <button class="kl-cats__pill" type="button" role="tab" aria-selected="false" data-cat-idx="7">SUV Familial</button>
+            </div>
+          </div>
+
+          <div class="kl-cats__stage">
+            <button class="kl-cats__arrow kl-cats__arrow--prev" type="button" data-cat-prev aria-label="Catégorie précédente">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
             </button>
-            <button class="kl-cat" type="button" data-kl-chip="berline">
-              <span class="kl-cat__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M3 14h18l-2-4H7L3 14Z" /><path d="M2 14v3h2m16-3v3h2M6 17h12" /><circle cx="7" cy="17" r="2" /><circle cx="17" cy="17" r="2" /></svg>
-              </span>
-              <div>
-                <span class="kl-cat__name">Berlines</span>
-                <span class="kl-cat__count">Sportives &amp; confort</span>
-              </div>
+
+            <button class="kl-cats__slot kl-cats__slot--prev" type="button" data-cat-prev aria-label="Voir la catégorie précédente">
+              <img src="/src/assets/images/categories/cat-zotye-t700.webp" alt="Zotye T700" width="1000" height="545" data-cat-prev-img />
+              <span class="kl-cats__badge" data-cat-prev-label>SUV Familial</span>
             </button>
-            <button class="kl-cat" type="button" data-kl-chip="4x4">
-              <span class="kl-cat__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M2 14h20l-2-6H5L2 14Z" /><path d="M2 14v4h2m16-4v4h2" /><circle cx="7" cy="18" r="2.2" /><circle cx="17" cy="18" r="2.2" /></svg>
-              </span>
-              <div>
-                <span class="kl-cat__name">4x4 &amp; Pick-up</span>
-                <span class="kl-cat__count">Tout-terrain &amp; robustes</span>
-              </div>
+
+            <a class="kl-cats__slot kl-cats__slot--active" href="catalogue.html" data-cat-active-link>
+              <img src="/src/assets/images/categories/cat-changan-univ.webp" alt="Changan UNI-V" width="1000" height="545" data-cat-active-img />
+              <span class="kl-cats__model" data-cat-active-model>Changan UNI-V</span>
+              <span class="kl-cats__badge kl-cats__badge--active" data-cat-active-label>Berline Sport · Disponible</span>
+            </a>
+
+            <button class="kl-cats__slot kl-cats__slot--next" type="button" data-cat-next aria-label="Voir la catégorie suivante">
+              <img src="/src/assets/images/categories/cat-mercedes-gle.webp" alt="Mercedes-Benz GLE" width="1000" height="545" data-cat-next-img />
+              <span class="kl-cats__badge" data-cat-next-label>SUV Luxe</span>
             </button>
-            <button class="kl-cat" type="button" data-kl-chip="electrique">
-              <span class="kl-cat__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" /></svg>
-              </span>
-              <div>
-                <span class="kl-cat__name">Électrique</span>
-                <span class="kl-cat__count">Lexus RZ 450e, BYD</span>
-              </div>
+
+            <button class="kl-cats__arrow kl-cats__arrow--next" type="button" data-cat-next aria-label="Catégorie suivante">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
             </button>
-            <button class="kl-cat" type="button" data-kl-chip="all">
-              <span class="kl-cat__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg>
-              </span>
-              <div>
-                <span class="kl-cat__name">Tout voir</span>
-                <span class="kl-cat__count">Showroom Ouaga 2000</span>
-              </div>
+          </div>
+
+          <div class="kl-cats__thumbs" role="group" aria-label="Aperçu rapide des catégories">
+            <button class="kl-cats__thumb is-active" type="button" data-cat-idx="0" aria-label="Berline Sport — Changan UNI-V">
+              <img src="/src/assets/images/categories/cat-changan-univ.webp" alt="" width="100" height="55" />
+            </button>
+            <button class="kl-cats__thumb" type="button" data-cat-idx="1" aria-label="SUV Luxe — Mercedes-Benz GLE">
+              <img src="/src/assets/images/categories/cat-mercedes-gle.webp" alt="" width="100" height="55" />
+            </button>
+            <button class="kl-cats__thumb" type="button" data-cat-idx="2" aria-label="4x4 — Jetour Traveller T2">
+              <img src="/src/assets/images/categories/cat-jetour-t2.webp" alt="" width="100" height="55" />
+            </button>
+            <button class="kl-cats__thumb" type="button" data-cat-idx="3" aria-label="SUV Compact — Landwind X7 2.0T">
+              <img src="/src/assets/images/categories/cat-landwind-x7.webp" alt="" width="100" height="55" />
+            </button>
+            <button class="kl-cats__thumb" type="button" data-cat-idx="4" aria-label="Crossover — Mazda CX-5">
+              <img src="/src/assets/images/categories/cat-mazda-cx5.webp" alt="" width="100" height="55" />
+            </button>
+            <button class="kl-cats__thumb" type="button" data-cat-idx="5" aria-label="Grand SUV — Skynomad SUV">
+              <img src="/src/assets/images/categories/cat-skynomad-suv.webp" alt="" width="100" height="55" />
+            </button>
+            <button class="kl-cats__thumb" type="button" data-cat-idx="6" aria-label="Berline Hybride — Toyota Camry SE Hybrid">
+              <img src="/src/assets/images/categories/cat-toyota-camry.webp" alt="" width="100" height="55" />
+            </button>
+            <button class="kl-cats__thumb" type="button" data-cat-idx="7" aria-label="SUV Familial — Zotye T700">
+              <img src="/src/assets/images/categories/cat-zotye-t700.webp" alt="" width="100" height="55" />
             </button>
           </div>
         </div>
